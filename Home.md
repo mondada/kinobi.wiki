@@ -2,7 +2,7 @@
 
 ## Downloading
 
-The latest release of Kinobi is available as a **.run** package available via the [Releases](https://github.com/mondada/kinobi/releases) page.
+The latest release of Kinobi is available as a **.run** package via the [Releases](https://github.com/mondada/kinobi/releases) page.
 
 ## Installation
 
@@ -12,7 +12,7 @@ For example:
 
 > `sudo ./KinobiInstaller_1.0.run`
 
-Once installation is complete, simply delete the **.run** package:
+Once installation is complete, delete the **.run** package:
 > `rm -f KinobiInstaller_1.0.run`
 
 ## Configuring Jamf Pro for Kinobi
