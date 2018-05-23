@@ -19,10 +19,10 @@ Once installation is complete, delete the **.run** package:
 
 To select Kinobi as your external patch source, navigate to *Settings* > *Computer Management* > *Patch Management* within Jamf Pro and select _New Patch External Source_.
 
-![Jamf Patch Management screenshot]()
+![Jamf Patch Management screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/jamf_pro_patch_management.png)
 
 Enter a suitable display name, and enter your NetSUS server URL, followed by `v1.php`. If enabling SSL, ensure Jamf Pro will trust the NetSUS SSL certificate.
 
-![New External Patch Source screenshot]()
+![New External Patch Source screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/jamf_pro_patch_management.png)
 
 Click Save, and Jamf Pro is now using Kinobi as your external patch source.
