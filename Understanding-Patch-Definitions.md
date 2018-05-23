@@ -2,7 +2,7 @@ Patch definitions contain information regarding a software titles version histor
 
 For more information, see [*Jamf Pro External Patch Source Endpoints*](https://www.jamf.com/jamf-nation/articles/497/jamf-pro-external-patch-source-endpoints) on Jamf Nation.
 
-![Jamf patch defintion diagram]()
+![Jamf patch defintion diagram](https://github.com/mondada/kinobi/blob/development/docs/images/definitions.svg)
 
 *Each box represents a data object. Green boxes indicate a required objects, while blue boxes indicate optional objects.*
 
