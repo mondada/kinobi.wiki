@@ -1,4 +1,6 @@
-Kinobi uses an SQLite database to store patch definitions. These backups can be configured by selecting *Database* from the NetSUS *Settings* page.
+Kinobi uses an SQLite database to store patch definitions. These backups can be configured by selecting *Patch* from the NetSUS *Settings* page.
+
+![Settings screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/settings.png)
 
 # Backup and Restore
 ![Backup and Restore screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/database.png)
