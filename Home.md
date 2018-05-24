@@ -6,7 +6,7 @@ The latest release of Kinobi is available as a **.run** package via the [Release
 
 ## Installation
 
-Once downloaded to your NetSUS server, simply `chmod +x` the **.run** package and execute as root.
+Once downloaded to your NetSUS, simply `chmod +x` the **.run** package and execute as root.
 For example:
 > `chmod +x KinobiInstaller_1.0.run`
 >
@@ -21,7 +21,7 @@ To select Kinobi as your external patch source, navigate to *Settings* > *Comput
 
 ![Jamf Patch Management screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/jamf_pro_patch_management.png)
 
-Enter a suitable display name, and enter your NetSUS server URL, followed by `v1.php`. If enabling SSL, ensure Jamf Pro will trust the NetSUS SSL certificate.
+Enter a suitable display name, and enter your NetSUS' fully qualified domain name (FQDN) or IP address, followed by `v1.php`. If enabling SSL, ensure Jamf Pro will trust the NetSUS SSL certificate.
 
 ![New External Patch Source screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/jamf_pro_patch_management.png)
 
