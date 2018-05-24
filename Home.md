@@ -26,3 +26,9 @@ Enter a suitable display name, and enter your NetSUS' fully qualified domain nam
 ![New External Patch Source screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/jamf_pro_patch_management.png)
 
 Click Save, and Jamf Pro is now using Kinobi as your external patch source.
+
+## Configuring Kinobi Backup Schedules
+
+**By default, no backup schedule is set. Please ensure a suitable backup schedule is configured.**
+
+For more information about backups and scheduling, please see [Kinobi Settings](https://github.com/mondada/kinobi/wiki/Kinobi-Settings).
