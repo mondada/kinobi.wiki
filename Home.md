@@ -9,7 +9,7 @@ The latest release of Kinobi is available as a **.run** package via the [Release
 Once downloaded to your NetSUS server, simply `chmod +x` the **.run** package and execute as root.
 For example:
 > `chmod +x KinobiInstaller_1.0.run`
-
+>
 > `sudo ./KinobiInstaller_1.0.run`
 
 Once installation is complete, delete the **.run** package:
