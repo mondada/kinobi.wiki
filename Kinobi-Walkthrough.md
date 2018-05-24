@@ -24,7 +24,7 @@ For this example, set:
 * *Current Version* to **66.0.3359.181**
 * *ID* to **GoogleChrome**
 
-![Creating a new software title screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_software_title.png)
+![Creating a new software title screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_software_title.png)
 
 **A new software title cannot be enabled until at least one requirement and one patch has been defined.**
 
@@ -41,7 +41,7 @@ Software title requirements are used to determine which computers in your enviro
 
 For this example, set *Application Bundle ID* to **com.google.Chrome**.
 
-![Adding a software title requirement screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_software_title_requirement.png)
+![Adding a software title requirement screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_software_title_requirement.png)
 
 ## 3. Creating a software title patch
 
@@ -63,7 +63,7 @@ For this example, set:
 * *Minimum Operation System* to **10.10**
 * *Reboot* to **False**
 
-![Creating a software title patch screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_patch.png)
+![Creating a software title patch screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch.png)
 
 **A new software title patch cannot be enabled until at least one capability and one component has been defined.**
 
@@ -81,7 +81,7 @@ For this example, set:
 * *Name* to **Google Chrome**
 * *Version* to **66.0.3359.181**
 
-![Creating a patch component screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_patch_component.png)
+![Creating a patch component screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_component.png)
 
 ## 5. Adding patch component criteria
 
@@ -96,7 +96,7 @@ Capabilities are used to determine which computers in your environment have this
 
 For this example, set *Application Version* to **66.0.3359.181**.
 
-![Adding patch component criteria screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_patch_component_criteria.png)
+![Adding patch component criteria screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_component_criteria.png)
 
 ## 6. Adding computer capability criteria
 
@@ -111,7 +111,7 @@ Capabilities are used to determine which computers in your environment have the 
 
 For this example, ensure *Operating System Version* **is greater than or equal to 10.10**.
 
-![Adding computer capability criteria screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/new_patch_capability.png)
+![Adding computer capability criteria screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_capability.png)
 
 ## 7. Enabling software title patches
 
@@ -119,13 +119,13 @@ Having created both a software title and an initial patch, and with all criteria
 
 From the *Patch* tab within the *66.0.3359.181* patch, select **Enable**.
 
-![Enabling software title patches screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/enable_patch.png)
+![Enabling software title patches screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/enable_patch.png)
 
 ## 8. Enabling software titles
 
 Return to the *Software Titles* page, and select the **Enable** checkbox next to the newly-created *Google Chrome* software title.
 
-![Enabling software titles screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/software_title_enable.png)
+![Enabling software titles screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/software_title_enable.png)
 
 ## Next Steps
 
