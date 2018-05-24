@@ -78,9 +78,9 @@ For this example, set:
 
 * *Version* to **66.0.3359.181**
 * *Release date* to **2018-05-15T00:00:00Z**
-* *Standalone* to **True**
+* *Standalone* to **Yes**
 * *Minimum Operation System* to **10.10**
-* *Reboot* to **False**
+* *Reboot* to **No**
 
 ![Creating a software title patch screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch.png)
 
