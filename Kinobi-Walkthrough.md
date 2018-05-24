@@ -33,11 +33,28 @@ For this example, set:
 Software title requirements are used to determine which computers in your environment have this software title installed, and (by default) are defined by a combination of the following four criteria:
 
 * Application Bundle ID
+* Application Title
 * Application Version
-* Platform
+* Architecture Type
+* Boot Drive Available MB
+* Drive Capacity MB
+* Make
+* Model
+* Model Identifier
+* Number of Processors
+* Operating System
+* Operating System Build
+* Operating System Name
 * Operating System Version
+* Optical Drive
+* Platform
+* Processor Speed MHz
+* Processor Type
+* SMC Version
+* Total Number of Cores
+* Total RAM MB
 
-**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a seperate selectable criteria.**
+**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a seperate selectable criteria. These EAs must be created seperately to those within Jamf Pro.**
 
 For this example, set *Application Bundle ID* to **com.google.Chrome**.
 
