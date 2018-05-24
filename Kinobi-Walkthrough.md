@@ -15,7 +15,7 @@ A software title is defined by the following criteria:
 * Current Version
 * ID
 
-**As both *Application Name* and *Bundle Identifier* are deprecated criteria, these fields should be left blank.**
+**As both *Application Name* and *Bundle Identifier* are deprecated criteria, these fields may be left blank.**
 
 For this example, set:
 
@@ -30,7 +30,7 @@ For this example, set:
 
 ## 2. Adding a software title requirement
 
-Software title requirements are used to determine which computers in your environment have this software title installed, and (by default) are defined by a combination of the following four criteria:
+Software title requirements are used to determine which computers in your environment have this software title installed, and are defined by a combination of the following criteria:
 
 * Application Bundle ID
 * Application Title
@@ -54,7 +54,9 @@ Software title requirements are used to determine which computers in your enviro
 * Total Number of Cores
 * Total RAM MB
 
-**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a seperate selectable criteria. These EAs must be created seperately to those within Jamf Pro.**
+**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a separate selectable criteria. These EAs must be created separately to those within Jamf Pro.**
+
+**The operators presented are dependent on the selected criteria, and an alert will be shown if an operator has been changed as a result of a change in criteria.**
 
 For this example, set *Application Bundle ID* to **com.google.Chrome**.
 
@@ -102,14 +104,33 @@ For this example, set:
 
 ## 5. Adding patch component criteria
 
-Capabilities are used to determine which computers in your environment have this software title patch version installed. These are (by default) defined by a combination of the following four criteria:
+Capabilities are used to determine which computers in your environment have this specific software title patch version installed. These are defined by a combination of the following criteria:
 
 * Application Bundle ID
+* Application Title
 * Application Version
-* Platform
+* Architecture Type
+* Boot Drive Available MB
+* Drive Capacity MB
+* Make
+* Model
+* Model Identifier
+* Number of Processors
+* Operating System
+* Operating System Build
+* Operating System Name
 * Operating System Version
+* Optical Drive
+* Platform
+* Processor Speed MHz
+* Processor Type
+* SMC Version
+* Total Number of Cores
+* Total RAM MB
 
-**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a seperate selectable criteria.**
+**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a separate selectable criteria. These EAs must be created separately to those within Jamf Pro.**
+
+**The operators presented are dependent on the selected criteria, and an alert will be shown if an operator has been changed as a result of a change in criteria.**
 
 For this example, set *Application Version* to **66.0.3359.181**.
 
@@ -117,16 +138,37 @@ For this example, set *Application Version* to **66.0.3359.181**.
 
 ## 6. Adding computer capability criteria
 
-Capabilities are used to determine which computers in your environment have the ability to install and run this software title patch. These are (by default) defined by a combination of the following four criteria:
+Capabilities are used to determine which computers in your environment have the ability to install and run this software title patch. These are defined by a combination of the following criteria:
 
 * Application Bundle ID
+* Application Title
 * Application Version
-* Platform
+* Architecture Type
+* Boot Drive Available MB
+* Drive Capacity MB
+* Make
+* Model
+* Model Identifier
+* Number of Processors
+* Operating System
+* Operating System Build
+* Operating System Name
 * Operating System Version
+* Optical Drive
+* Platform
+* Processor Speed MHz
+* Processor Type
+* SMC Version
+* Total Number of Cores
+* Total RAM MB
 
-**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a seperate selectable criteria.**
+**Extension Attributes (EAs) can also be used as a criteria. Each EA will appear as a separate selectable criteria. These EAs must be created separately to those within Jamf Pro.**
 
-For this example, ensure *Operating System Version* **is greater than or equal to 10.10**.
+**The operators presented are dependent on the selected criteria, and an alert will be shown if an operator has been changed as a result of a change in criteria.**
+
+**Capabilities are typically defined by *Operating System Version*, and this should match the minimum operating system defined in the patch.**
+
+For this example, ensure *Operating System Version* is **greater than or equal** to **10.10**.
 
 ![Adding computer capability criteria screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_capability.png)
 
