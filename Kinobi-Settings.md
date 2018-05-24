@@ -8,4 +8,6 @@ Kinobi database backups can be downloaded to a local computer in **.gz** archive
 # Scheduling
 ![Scheduling screenshot](https://github.com/mondada/kinobi/blob/development/docs/images/backup_scheduling.png)
 
+**By default, no backup schedule is set. Please ensure a suitable backup schedule is configured.**
+
 Backups can be scheduled daily, and will be performed at midnight (local server time). A retention of up to 30 days can also be configured.
