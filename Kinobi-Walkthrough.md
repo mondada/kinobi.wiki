@@ -21,7 +21,7 @@ For this example, set:
 
 * *Name* to **Google Chrome**
 * *Publisher* to **Google**
-* *Current Version* to **66.0.3359.181**
+* *Current Version* to **69.0.3497.100**
 * *ID* to **GoogleChrome**
 
 ![Creating a new software title screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_software_title.png)
@@ -76,8 +76,8 @@ A software title patch is defined by the following criteria:
 
 For this example, set:
 
-* *Version* to **66.0.3359.181**
-* *Release date* to **2018-05-15T00:00:00Z**
+* *Version* to **69.0.3497.100**
+* *Release date* to **2018-09-16T00:00:00Z**
 * *Standalone* to **Yes**
 * *Minimum Operation System* to **10.10**
 * *Reboot* to **No**
@@ -98,7 +98,7 @@ A patch component defines the elements that comprise this software title patch v
 For this example, set:
 
 * *Name* to **Google Chrome**
-* *Version* to **66.0.3359.181**
+* *Version* to **69.0.3497.100**
 
 ![Creating a patch component screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_component.png)
 
@@ -176,7 +176,7 @@ For this example, ensure *Operating System Version* is **greater than or equal**
 
 Having created both a software title and an initial patch, and with all criteria now being met, both the patch and software title can be enabled.
 
-From the *Patch* tab within the *66.0.3359.181* patch, select **Enable**.
+From the *Patch* tab within the *69.0.3497.100* patch, select **Enable**.
 
 ![Enabling software title patches screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/enable_patch.png)
 
