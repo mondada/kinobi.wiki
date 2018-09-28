@@ -132,7 +132,10 @@ Capabilities are used to determine which computers in your environment have this
 
 **The operators presented are dependent on the selected criteria, and an alert will be shown if an operator has been changed as a result of a change in criteria.**
 
-For this example, set *Application Version* to **66.0.3359.181**.
+For this example, set:
+
+* *Application Bundle ID* to **com.google.Chrome**
+* *Application Version* to **66.0.3359.181**
 
 ![Adding patch component criteria screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/new_patch_component_criteria.png)
 
