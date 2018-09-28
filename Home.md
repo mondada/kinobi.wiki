@@ -8,12 +8,12 @@ The latest release of Kinobi is available as a **.run** package via the [Release
 
 Once downloaded to your NetSUS, simply `chmod +x` the **.run** package and execute as root.
 For example:
-> `chmod +x KinobiInstaller_1.0.run`
+> `chmod +x KinobiInstaller_1.1.run`
 >
-> `sudo ./KinobiInstaller_1.0.run`
+> `sudo ./KinobiInstaller_1.1.run`
 
 Once installation is complete, delete the **.run** package:
-> `rm -f KinobiInstaller_1.0.run`
+> `rm -f KinobiInstaller_1.1.run`
 
 ## Configuring Jamf Pro for Kinobi
 
