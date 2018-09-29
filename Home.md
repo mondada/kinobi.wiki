@@ -17,7 +17,9 @@ Once installation is complete, delete the **.run** package:
 
 ## Upgrading
 
-Kinobi can be upgraded simply by running the **.run** package, as above. Kinobi 1.1 requires NetSUS 5.0 or later; please see NetSUS' [Getting Started guide](https://github.com/jamf/NetSUS/blob/master/docs/getting_started.md) for more information on NetSUS.
+Kinobi can be upgraded simply by running the **.run** package, as above.
+
+**Kinobi 1.1 requires NetSUS 5.0 or later; please see NetSUS' [Getting Started guide](https://github.com/jamf/NetSUS/blob/master/docs/getting_started.md) for more information on NetSUS.**
 
 ## Configuring Jamf Pro for Kinobi
 
