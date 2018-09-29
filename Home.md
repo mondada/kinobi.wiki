@@ -15,6 +15,10 @@ For example:
 Once installation is complete, delete the **.run** package:
 > `rm -f KinobiInstaller_1.1.run`
 
+## Upgrading
+
+Kinobi can be upgraded simply by running the **.run** package, as above. Kinobi 1.1 requires NetSUS 5.0 or later; please see NetSUS' [Getting Started guide](https://github.com/jamf/NetSUS/blob/master/docs/getting_started.md) for more information on NetSUS.
+
 ## Configuring Jamf Pro for Kinobi
 
 To select Kinobi as your external patch source, navigate to *Settings* > *Computer Management* > *Patch Management* within Jamf Pro and select _New Patch External Source_.
