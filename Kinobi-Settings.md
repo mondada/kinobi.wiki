@@ -17,4 +17,4 @@ Kinobi database backups can be downloaded to a local computer in **.gz** archive
 # External Sources
 ![External Sources screenshot](https://github.com/mondada/kinobi/blob/master/docs/images/subscription.png)
 
-Kinobi can leverage an external patch definition source for patch definitions. Please see ![Kinobi.io](http://kinobi.io) for more information.
+Kinobi can leverage an external patch definition source for patch definitions. Please see [Kinobi.io](http://kinobi.io) for more information.
